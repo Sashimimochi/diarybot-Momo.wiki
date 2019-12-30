@@ -1,1 +1,13 @@
-Welcome to the diarybot-Momo wiki!
+# diarybot-Momoへようこそ！！
+
+## Info
+
+### 現在最終調整中
+
+diarybot-Momoにご興味をもっていただきありがとうございます。
+現在、リリースに向けて最終調整中です。
+あとほんの少しだけお待ちください。
+
+お問い合わせは@さしみもちまで
+Twitter：@Sashimimochi343
+2019/12/31
